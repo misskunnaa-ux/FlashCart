@@ -1,0 +1,6 @@
+{
+  "name": "Vocabulary Flashcards",
+  "description": "An interactive, beautiful English vocabulary flip-card application with problem-solving methodology panels, category filtering, and custom vocabulary input.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
